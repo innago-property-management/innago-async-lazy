@@ -1,0 +1,16 @@
+﻿[assembly: System.Reflection.AssemblyMetadata("RepositoryUrl", "https://github.com/innago-property-management/innago-async-lazy")]
+[assembly: System.Runtime.CompilerServices.InternalsVisibleTo("DynamicProxyGenAssembly2")]
+[assembly: System.Runtime.CompilerServices.InternalsVisibleTo("UnitTests")]
+namespace Innago.Shared.AsyncLazy
+{
+    [JetBrains.Annotations.PublicAPI]
+    public class AsyncLazy<T> : System.Lazy<System.Threading.Tasks.Task<T>>
+    {
+        public AsyncLazy(System.Func<System.Threading.Tasks.Task<T>> taskFactory) { }
+        public AsyncLazy(System.Func<T> valueFactory) { }
+        public System.Runtime.CompilerServices.TaskAwaiter<T> GetAwaiter() { }
+        public T GetValue() { }
+        public static T op_Implicit(Innago.Shared.AsyncLazy.AsyncLazy<T> lazy) { }
+        public static Innago.Shared.AsyncLazy.AsyncLazy<T> op_Implicit(System.Func<System.Threading.Tasks.Task<T>> taskFactory) { }
+    }
+}

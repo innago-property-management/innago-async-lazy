@@ -1,0 +1,7 @@
+Innago.Shared.AsyncLazy.AsyncLazy<T>
+Innago.Shared.AsyncLazy.AsyncLazy<T>.AsyncLazy(System.Func<System.Threading.Tasks.Task<T>!>! taskFactory) -> void
+Innago.Shared.AsyncLazy.AsyncLazy<T>.AsyncLazy(System.Func<T>! valueFactory) -> void
+Innago.Shared.AsyncLazy.AsyncLazy<T>.GetAwaiter() -> System.Runtime.CompilerServices.TaskAwaiter<T>
+Innago.Shared.AsyncLazy.AsyncLazy<T>.GetValue() -> T
+static Innago.Shared.AsyncLazy.AsyncLazy<T>.implicit operator Innago.Shared.AsyncLazy.AsyncLazy<T>!(System.Func<System.Threading.Tasks.Task<T>!>! taskFactory) -> Innago.Shared.AsyncLazy.AsyncLazy<T>!
+static Innago.Shared.AsyncLazy.AsyncLazy<T>.implicit operator T(Innago.Shared.AsyncLazy.AsyncLazy<T>! lazy) -> T
